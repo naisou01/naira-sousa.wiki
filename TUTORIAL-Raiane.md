@@ -14,25 +14,25 @@ Acesse o site oficial do **Ubuntu**, faça download  do   **Ubuntu server** , ve
 
 UPDATE: é usado para baixar as atualizações e informações dos pacotes de todas as fontes (repositórios) configurados.
 
-**`Sudo apt update`**
+`Sudo apt update`
 
 2 - Usar o comando upgrade
 
 UPGRADE: é usado para instalar as atualizações disponíveis dos pacotes instalados atualmente no sistema.
 
-**`Sudo apt upgrade -y`**
+`Sudo apt upgrade -y`
 
 3- Instalação do apache 
 
-`**Sudo apt install apache2 -y **`
+`Sudo apt install apache2 -y `
 
 4 - Iniciar o serviço apache 
 
-`**Systemctl start apache2 **`
+`Systemctl start apache2 `
 
 5 - Para ver se serviço está rodando corretamente basta usar o comando 
 
-`**Systemctl status apache 2**`
+`Systemctl status apache 2`
 
 
 ### **Imagens referentes a instalação do Apache:**
