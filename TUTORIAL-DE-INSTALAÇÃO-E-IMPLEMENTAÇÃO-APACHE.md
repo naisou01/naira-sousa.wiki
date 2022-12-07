@@ -1,38 +1,29 @@
- ##  **TUTORIAL APACHE** 
- 
-**Primeiro etapa**:
+ ### **TUTORIAL DE INSTALACÃO E IMPLEMENTAÇÃO DO APACHE** 
 
- Acesse o site do  **virtualbox**, faça o download da versão 7.0 e instale.
 
-**Segundo etapa**: 
-
-Acesse o site oficial do **Ubuntu**, faça download  do   **Ubuntu server** , versão 22.10 e instale.
-
-**Terceiro etapa**:
-
-1- Atualizar comando update 
-
-UPDATE: é usado para baixar as atualizações e informações dos pacotes de todas as fontes (repositórios) configurados.
+1 PASSO - baixar as atualizações e informações dos pacotes de todas as fontes.
 
 `Sudo apt update`
 
-2 - Usar o comando upgrade
 
-UPGRADE: é usado para instalar as atualizações disponíveis dos pacotes instalados atualmente no sistema.
+
+2 PASSO - Instalar as atualizações disponíveis dos pacotes instalados no sistema 
 
 `Sudo apt upgrade -y`
 
-3- Instalação do apache 
+3 PASSO - Instalação do apache 
 
 `Sudo apt install apache2 -y `
 
-4 - Iniciar o serviço apache 
+4 PASSO - Iniciar o serviço apache 
 
 `Systemctl start apache2 `
 
-5 - Para ver se serviço está rodando corretamente basta usar o comando 
+5 PASSO - Para ver se serviço está rodando corretamente basta usar o comando 
 
-`Systemctl status apache 2`
+`Systemctl status apache2`
+
+
 
 
 ### **Imagens referentes a instalação do Apache:**
