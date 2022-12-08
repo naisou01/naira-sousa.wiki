@@ -32,6 +32,7 @@
 ## `Systemctl status apache2`
 
 ![5](https://user-images.githubusercontent.com/120048969/206277576-8fb1580c-99f9-43ba-a599-21fe7a9cdf49.jpg)
+![](https://uploaddeimagens.com.br/imagens/c_dnpHI)
 
 ### --> Jogamos o IP do nosso servidor no navegador fora da máquina virtual para ver se estava funcionando
 
