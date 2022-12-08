@@ -21,7 +21,7 @@
 
 ![3](https://user-images.githubusercontent.com/120048969/206277494-b4215603-d6ce-47e2-a739-9ec68879b3c1.jpg)
 
-### 4 PASSO - Iniciar o serviço apache 
+### 4 PASSO - Iniciar o serviço do apache 
 
 ## `Systemctl start apache2 `
 
